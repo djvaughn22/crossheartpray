@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 
 type CrossHeartPrayHeroProps = {
@@ -36,7 +37,10 @@ export default function CrossHeartPrayHero({
 
       <p className="mt-4 text-center text-lg font-black uppercase tracking-[0.28em] text-emerald-100 sm:text-xl">BIBLE EVERY DAY</p>
 
-      <p className="mt-2 text-center text-base font-semibold text-slate-300">Share the Good News.</p>
+      {/* Nov 27 2026 (owner): the tagline opens Share the Good News. Same text, same size. */}
+      <p className="mt-2 text-center text-base font-semibold text-slate-300">
+        <Link href="/good-news" className="text-inherit no-underline hover:underline focus-visible:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-300">Share the Good News.</Link>
+      </p>
 
       {children ? (
         <div className="mx-auto mt-7 max-w-3xl text-base font-semibold leading-8 text-slate-300 sm:text-lg">

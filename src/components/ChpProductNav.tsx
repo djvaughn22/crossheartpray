@@ -18,6 +18,7 @@ import BrandHomeLink from "./BrandHomeLink";
 // Scripture link on the site; see chpProductNavBibleIcon.test.ts).
 const LINKS = [
   { href: "/", label: "Home" },
+  { href: "/good-news", label: "Share the Good News" },
   { href: "/daily-hope", label: "Daily Hope" },
   { href: "/bible-reading-plan", label: "Reading Plan" },
   { href: "/life-essentials", label: "Life Essentials" },
